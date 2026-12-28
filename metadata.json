@@ -1,0 +1,6 @@
+{
+  "name": "ReelVault",
+  "description": "High-craft Instagram Reels, post, and carousel downloader with in-app video playback, download queue, searchable library, on-device M4A audio extraction, and optional self-hosted riad-azz API support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
